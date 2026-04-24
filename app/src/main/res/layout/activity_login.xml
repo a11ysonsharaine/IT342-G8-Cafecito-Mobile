@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Cafecito Login Screen - Android XML Layout
+    Color Palette:
+    - Deep Brown: #4E342E
+    - Mocha: #6D4C41
+    - Cream: #F5EBDD
+    - Soft Beige: #E8D8C3
+    - Latte Accent: #C8A27E
+    - Text Primary: #2C1810
+    - Text Secondary: #8D6E63
+-->
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5EBDD"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- Main Container -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="32dp">
+
+                <!-- Logo Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_marginBottom="32dp">
+
+                    <ImageView
+                        android:id="@+id/logo_image"
+                        android:layout_width="192dp"
+                        android:layout_height="192dp"
+                        android:src="@drawable/logo"
+                        android:contentDescription="Cafecito logo"
+                        android:scaleType="centerInside"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        android:id="@+id/title_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Welcome Back"
+                        android:textSize="26sp"
+                        android:textColor="#2C1810"
+                        android:fontFamily="@font/poppins_bold"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="4dp"/>
+
+                    <TextView
+                        android:id="@+id/subtitle_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sign in to continue to Cafecito"
+                        android:textSize="14sp"
+                        android:textColor="#8D6E63"
+                        android:fontFamily="@font/open_sans_regular"/>
+
+                </LinearLayout>
+
+                <!-- Error Banner (Initially Hidden) -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/error_banner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    android:visibility="gone"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFF5F5"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="12dp"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/ic_alert_circle"
+                            app:tint="#B91C1C"
+                            android:contentDescription="Error icon"
+                            android:layout_marginEnd="10dp"/>
+
+                        <TextView
+                            android:id="@+id/error_text"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Invalid email or password. Please try again."
+                            android:textSize="14sp"
+                            android:textColor="#B91C1C"
+                            android:fontFamily="@font/open_sans_regular"/>
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <!-- Email Input Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Email Address"
+                        android:textSize="14sp"
+                        android:textColor="#4E342E"
+                        android:fontFamily="@font/poppins_medium"
+                        android:layout_marginBottom="6dp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/email_input_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxStrokeColor="#4E342E"
+                        app:boxStrokeWidth="1dp"
+                        app:hintEnabled="false"
+                        app:errorEnabled="true"
+                        app:errorTextColor="#EF4444">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/email_input"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="you@example.com"
+                            android:inputType="textEmailAddress"
+                            android:textSize="14sp"
+                            android:textColor="#2C1810"
+                            android:padding="12dp"
+                            android:background="@drawable/input_background"
+                            android:fontFamily="@font/open_sans_regular"/>
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Email Error Message (Initially Hidden) -->
+                    <LinearLayout
+                        android:id="@+id/email_error_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="6dp"
+                        android:visibility="gone"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="12dp"
+                            android:layout_height="12dp"
+                            android:src="@drawable/ic_alert_circle"
+                            app:tint="#EF4444"
+                            android:contentDescription="Error"
+                            android:layout_marginEnd="4dp"/>
+
+                        <TextView
+                            android:id="@+id/email_error_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textSize="12sp"
+                            android:textColor="#EF4444"
+                            android:fontFamily="@font/open_sans_regular"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Password Input Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="28dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Password"
+                        android:textSize="14sp"
+                        android:textColor="#4E342E"
+                        android:fontFamily="@font/poppins_medium"
+                        android:layout_marginBottom="6dp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/password_input_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxStrokeColor="#4E342E"
+                        app:boxStrokeWidth="1dp"
+                        app:hintEnabled="false"
+                        app:errorEnabled="true"
+                        app:errorTextColor="#EF4444"
+                        app:passwordToggleEnabled="true"
+                        app:passwordToggleTint="#8D6E63">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/password_input"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="Enter your password"
+                            android:inputType="textPassword"
+                            android:textSize="14sp"
+                            android:textColor="#2C1810"
+                            android:padding="12dp"
+                            android:background="@drawable/input_background"
+                            android:fontFamily="@font/open_sans_regular"/>
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Password Error Message (Initially Hidden) -->
+                    <LinearLayout
+                        android:id="@+id/password_error_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="6dp"
+                        android:visibility="gone"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="12dp"
+                            android:layout_height="12dp"
+                            android:src="@drawable/ic_alert_circle"
+                            app:tint="#EF4444"
+                            android:contentDescription="Error"
+                            android:layout_marginEnd="4dp"/>
+
+                        <TextView
+                            android:id="@+id/password_error_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textSize="12sp"
+                            android:textColor="#EF4444"
+                            android:fontFamily="@font/open_sans_regular"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Sign In Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sign_in_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sign In"
+                    android:textSize="14sp"
+                    android:textColor="#FFFFFF"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:padding="14dp"
+                    android:backgroundTint="#4E342E"
+                    app:cornerRadius="12dp"
+                    app:elevation="4dp"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- Loading Progress (Initially Hidden) -->
+                <ProgressBar
+                    android:id="@+id/loading_progress"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:visibility="gone"
+                    android:indeterminateTint="#4E342E"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- Divider Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="24dp">
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1"
+                        android:background="#E8D8C3"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Don't have an account?"
+                        android:textSize="12sp"
+                        android:textColor="#8D6E63"
+                        android:fontFamily="@font/poppins_regular"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"/>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1"
+                        android:background="#E8D8C3"/>
+
+                </LinearLayout>
+
+                <!-- Create Account Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/create_account_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Create Account"
+                    android:textSize="14sp"
+                    android:textColor="#4E342E"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:padding="14dp"
+                    android:backgroundTint="#FFFFFF"
+                    app:strokeColor="#4E342E"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="12dp"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Footer Note -->
+        <TextView
+            android:id="@+id/footer_note"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="By signing in, you agree to our Terms of Service and Privacy Policy."
+            android:textSize="12sp"
+            android:textColor="#8D6E63"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.6"
+            android:fontFamily="@font/open_sans_regular"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Cafecito" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Primary Colors -->
+        <item name="colorPrimary">#F5EBDD</item>
+        <item name="colorPrimaryVariant">#E8D8C3</item>
+        <item name="colorOnPrimary">#4E342E</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">#C8A27E</item>
+        <item name="colorSecondaryVariant">#A9825E</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">#F5EBDD</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">#F5EBDD</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">#4E342E</item>
+        <item name="android:textColorSecondary">#8D6E63</item>
+
+        <!-- ✅ TOOLBAR STYLING (IMPORTANT) -->
+        <item name="toolbarStyle">@style/ToolbarStyle</item>
+        <item name="appBarLayoutStyle">@style/AppBarLayoutStyle</item>
+
+        <!-- Material Components -->
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+        <item name="editTextStyle">@style/Widget.MaterialComponents.TextInputEditText.OutlinedBox</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.MaterialComponents.Body1</item>
+
+    </style>
+
+
+
+
+
+</resources>

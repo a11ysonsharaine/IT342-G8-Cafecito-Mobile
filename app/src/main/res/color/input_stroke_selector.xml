@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Focused state - deep brown border -->
+    <item android:color="@color/deep_brown" android:state_focused="true"/>
+
+    <!-- Error state - red border -->
+    <item android:color="@color/error_red" android:state_activated="true"/>
+
+    <!-- Default state - soft beige border -->
+    <item android:color="@color/soft_beige"/>
+</selector>

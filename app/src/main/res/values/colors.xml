@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Cafecito Brand Colors -->
+    <color name="deep_brown">#4E342E</color>
+    <color name="mocha">#6D4C41</color>
+    <color name="cream">#F5EBDD</color>
+    <color name="soft_beige">#E8D8C3</color>
+    <color name="latte_accent">#C8A27E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2C1810</color>
+    <color name="text_secondary">#8D6E63</color>
+
+    <!-- Status Colors -->
+    <color name="error_red">#EF4444</color>
+    <color name="error_background">#FFF5F5</color>
+    <color name="success_green">#16A34A</color>
+    <color name="success_bg">#DCFCE7</color>
+
+    <!-- Password Strength Colors -->
+    <color name="strength_weak">#F87171</color>
+    <color name="strength_fair">#F59E0B</color>
+    <color name="strength_good">#C8A27E</color>
+    <color name="strength_strong">#22C55E</color>
+
+</resources>

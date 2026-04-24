@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Cafecito</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="app_logo">Cafecito Logo</string>
+    <string name="error_icon">Error icon</string>
+    <string name="success_icon">Success</string>
+
+    <!-- Landing / Login Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Sign in to continue to Cafecito</string>
+    <string name="sign_in">Sign In</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="terms_privacy_notice">By signing in, you agree to our Terms of Service and Privacy Policy.</string>
+    <string name="invalid_credentials">Invalid email or password. Please try again.</string>
+
+    <!-- Register Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Join thousands of coffee lovers</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="btn_sign_in_instead">Sign In Instead</string>
+    <string name="btn_create_account">Create Account</string>
+
+    <!-- Form Labels -->
+    <string name="label_full_name">Full Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+
+    <!-- Hints -->
+    <string name="hint_full_name">Maria Santos</string>
+    <string name="hint_email">you@example.com</string>
+    <string name="hint_password">Min. 6 characters</string>
+    <string name="hint_confirm_password">Re-enter your password</string>
+
+    <!-- Validation Errors -->
+    <string name="error_empty_name">Full name is required</string>
+    <string name="error_short_name">Name must be at least 2 characters</string>
+    <string name="error_empty_email">Email is required</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_empty_password">Password is required</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_empty_confirm">Please confirm your password</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+
+    <!-- Password Strength -->
+    <string name="strength_weak">Password strength: Weak</string>
+    <string name="strength_fair">Password strength: Fair</string>
+    <string name="strength_good">Password strength: Good</string>
+    <string name="strength_strong">Password strength: Strong</string>
+
+    <!-- Success Screen -->
+    <string name="account_created">Account Created!</string>
+    <string name="welcome_message">Welcome to Cafecito, %1$s! Redirecting to your dashboard…</string>
+    <string name="creating_account">Creating Account…</string>
+    <string name="passwords_match">Passwords match</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">Cafecito</string>
+    <string name="search_hint">Search coffee…</string>
+    <string name="search_placeholder">Search for coffee, latte, mocha…</string>
+    <string name="featured_products">Featured Products</string>
+    <string name="all_products">All Products</string>
+    <string name="cart">Cart</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Logout</string>
+    <string name="banner_title">Start Your Day Right</string>
+    <string name="banner_subtitle">Discover our premium coffee collection</string>
+
+    <!-- Dashboard Banner (NEW) -->
+    <string name="coffee_banner">Coffee banner background</string>
+    <string name="good_morning">Good Morning</string>
+    <string name="view_cart">View Cart</string>
+
+    <!-- Dashboard Sections (NEW) -->
+    <string name="featured_drinks">Featured Drinks</string>
+    <string name="featured_subtitle">Handpicked favorites just for you</string>
+    <string name="view_all">View All</string>
+    <string name="browse_menu">Browse Menu</string>
+    <string name="find_perfect_cup">Find your perfect cup</string>
+
+    <!-- Categories -->
+    <string name="category_all">All</string>
+    <string name="category_espresso">Espresso</string>
+    <string name="category_latte">Latte</string>
+    <string name="category_cappuccino">Cappuccino</string>
+    <string name="category_americano">Americano</string>
+    <string name="category_mocha">Mocha</string>
+    <string name="category_hot_coffee">Hot Coffee</string>
+    <string name="category_iced_coffee">Iced Coffee</string>
+
+    <!-- Category Cards (NEW) -->
+    <string name="hot_coffee">Hot Coffee</string>
+    <string name="iced_coffee">Iced Coffee</string>
+    <string name="hot_coffee_category_card">Browse hot coffee drinks</string>
+    <string name="iced_coffee_category_card">Browse iced coffee drinks</string>
+    <string name="hot_coffee_category_image">Hot coffee category background</string>
+    <string name="iced_coffee_category_image">Iced coffee category background</string>
+    <string name="coffee_icon">Coffee icon</string>
+    <string name="snowflake_icon">Snowflake icon</string>
+    <string name="items_available">12 items available</string>
+    <string name="items_badge">12</string>
+
+    <!-- Product Card -->
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="view_details">View Details</string>
+    <string name="price_format">₱%1$.2f</string>
+
+    <!-- Empty States -->
+    <string name="no_products_found">No products found</string>
+    <string name="try_different_search">Try a different search term</string>
+    <string name="no_products">No products icon</string>
+</resources>
